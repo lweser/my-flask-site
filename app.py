@@ -34,7 +34,7 @@ HTML = '''
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>РемонтПрофи — Профессиональный ремонт с 2020</title>
+    <title>Кубань Мастер — Профессиональный ремонт с 2020</title>
     
     <!-- Bootstrap 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -371,7 +371,7 @@ HTML = '''
                     <i class="fas fa-tools text-white fs-4"></i>
                 </div>
                 <div>
-                    <span class="fs-3 fw-bold">Ремонт<span class="text-danger">Профи</span></span>
+                    <span class="fs-3 fw-bold">Кубань<span class="text-danger">Мастер</span></span>
                     <div class="text-muted" style="font-size: 12px; letter-spacing: 1px;">С 2020 ГОДА</div>
                 </div>
             </a>
@@ -405,8 +405,8 @@ HTML = '''
             <h1 class="display-4 fw-bold mb-4">ПРОФЕССИОНАЛЬНЫЙ РЕМОНТ<br><span class="text-warning">ЛЮБОЙ СЛОЖНОСТИ</span></h1>
             
             <p class="lead mb-5" style="max-width: 800px; margin: 0 auto;">
-                Более 300 реализованных проектов с 2020 года. От эконом до дизайнерского ремонта.
-                Фиксированная смета, гарантия 3 года, работаем 24/7.
+                Более 300 реализованных проектов с 2020 года. Работаем в Краснодаре и крае.
+                От эконом до дизайнерского ремонта. Фиксированная смета, гарантия 3 года, работаем 24/7.
             </p>
             
             <div class="row justify-content-center g-4 mt-5">
@@ -1046,11 +1046,11 @@ HTML = '''
                             <i class="fas fa-tools text-white fs-4"></i>
                         </div>
                         <div>
-                            <span class="fs-3 fw-bold">Ремонт<span class="text-danger">Профи</span></span>
+                            <span class="fs-3 fw-bold">Кубань<span class="text-danger">Мастер</span></span>
                         </div>
                     </div>
                     <p class="text-muted">
-                        Профессиональный ремонт офисов и квартир с 2020 года.<br>
+                        Профессиональный ремонт в Краснодаре и крае с 2020 года.<br>
                         6 видов ремонта, более 300 проектов.
                     </p>
                     <div class="mt-3">
@@ -1096,7 +1096,7 @@ HTML = '''
             <hr class="text-muted mt-4">
             
             <div class="text-center text-muted">
-                <p class="mb-0">© 2020-2025 РемонтПрофи. Все права защищены.</p>
+                <p class="mb-0">© 2020-2025 Кубань Мастер. Все права защищены.</p>
                 <p class="small mt-2">
                     ИНН 1234567890 | ОГРН 1234567890123 | Лицензия СРО №1234567
                 </p>
@@ -1374,11 +1374,11 @@ def view_requests():
 
 if __name__ == '__main__':
     print("=" * 60)
-    print("🚀 САЙТ 'РЕМОНТПРОФИ' ЗАПУЩЕН!")
+    print("🚀 САЙТ 'КУБАНЬ МАСТЕР' ЗАПУЩЕН!")
     print("📂 Открой в браузере: http://127.0.0.1:5000")
     print("📞 Телефон (красный): +7 918 287 66 51")
     print("🔨 6 видов ремонта")
-    print("🖼️ 12 примеров работ (гардеробная и балкон заменены)")
+    print("🖼️ 12 примеров работ")
     print("⭐ 8 преимуществ компании")
     print("💰 Скидка 10% при заказе в день обращения")
     print("📝 ФОРМА ЗАЯВКИ: без квадратных метров, добавлен вариант 'Прочее'")
